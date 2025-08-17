@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Login Error</title>
+<style>
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500&family=Pacifico&display=swap');
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(120deg, #f6d365, #fda085);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background-color: #fff;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  width: 400px;
+  text-align: center;
+}
+
+.container h2 {
+  font-family: 'Pacifico', cursive;
+  color: #e74c3c;
+  margin-bottom: 20px;
+}
+
+.error-icon {
+  font-size: 50px;
+  color: #e74c3c;
+  margin-bottom: 15px;
+}
+
+.button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background-color: #e67e22;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+.button:hover {
+  background-color: #d35400;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <div class="error-icon">⚠️</div>
+    <h2>Invalid Email or Password</h2>
+    <p>Please check your credentials and try again.</p>
+    <button class="button" onclick="window.location.href='login.html'">Back to Login</button>
+</div>
+
+</body>
+</html>
